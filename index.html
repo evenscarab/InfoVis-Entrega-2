@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>La Evolución del Mercado del Anime</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head>
+<body>
+
+<div class="page">
+  <div class="header">
+    <div class="title-block">
+      <span class="kicker">Anime TV · Top 50 Anual · 2000–2025</span>
+      <h1>La Evolución del<br>Mercado del Anime</h1>
+    </div>
+    <p class="subtitle">
+      Este <strong>gráfico de área apilada</strong> ilustra la drástica transformación del mercado televisivo de animación durante un cuarto de siglo. 
+      Al aislar la cuota de mercado del <strong>Top 50 de popularidad anual</strong>, observamos un 
+      <strong>cambio de paradigma estructural</strong>: el colapso de la ciencia ficción frente al dominio de la fantasía y el <em>isekai</em>. 
+      El análisis distingue entre animes que pertenecen exclusivamente a un género y aquellos que comparten ambos, revelando cómo la nueva demanda global reconfiguró la industria.
+    </p>
+  </div>
+
+  <div class="rule"></div>
+  
+  <button id="btn-volver" class="btn-volver">← Volver al panorama general</button>
+
+  <div id="chart-container">
+    
+    <div id="panel-ranking" class="panel-ranking">
+      <div id="cerrar-panel" class="cerrar-panel">×</div>
+      <h4 id="panel-titulo">Nombre del Anime</h4>
+      <p id="panel-año">Top 50 Anime del año <strong>2012</strong></p>
+      
+      <div class="termometro-container">
+        <div class="termometro-etiquetas">
+          <span>#50</span>
+          <span id="panel-rango-texto" class="rango-destacado">12/50</span>
+          <span>Top #1</span>
+        </div>
+        <div class="termometro-track">
+          <div class="termometro-marker" id="termometro-marker"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p class="source">
+      <strong>Fuente:</strong> AniList API &nbsp;·&nbsp;
+      Top 50 de popularidad por año de emisión, 2000–2025 &nbsp;·&nbsp;
+      Macrogéneros asignados mediante etiquetas oficiales de AniList &nbsp;·&nbsp;
+      Elaboración propia
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
